@@ -1,0 +1,15 @@
+{
+  "title": "OALD 分级",
+  "revision": "2026-12-07+u20261213",
+  "format": 3,
+  "author": "Fushi 自制",
+  "description": "牛津高阶第 10 版的 CEFR 级别（A1～C1）、Oxford 3000/5000 与学术词表 OPAL 标记，以词频形式显示（数值 1～5 对应 A1～C1，6 = 仅 OPAL）；多词性取最低级别；按 lemminflect 补 8221 个屈折变形（went、children 等），级别取原形，显示为「级别（原形）」；补 2 条弯撇号（’）写法，供不做撇号归一化的 Yomitan 匹配",
+  "attribution": "Oxford Advanced Learner's Dictionary 10th ed.（标签取自本目录 OALD10 Yomitan 版）",
+  "url": "https://www.oxfordlearnersdictionaries.com/about/wordlists",
+  "sourceLanguage": "en",
+  "targetLanguage": "en",
+  "frequencyMode": "rank-based",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan-commercial/main/indexes/level-oald-cefr.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan-commercial/releases/latest/download/level-oald-cefr.zip"
+}

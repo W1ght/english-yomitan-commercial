@@ -1,0 +1,14 @@
+{
+  "title": "新英和大辞典 第6版",
+  "author": "Caoimhe",
+  "url": "https://www.monokakido.jp/ja/dictionaries/knej/index.html",
+  "description": "研究社 新英和大辞典は、研究社の「研究社 新英和大辞典 第6版」を収録した英和辞典コンテンツです。\n\n永年にわたり版を重ねた改訂により磨き抜かれた収録語数は26万。さらに加わった特色により、学生から実務家までの幅広い要求に応える大辞典に成長しました。\nFushi 优化 2026-12-07：补词性 rules 212728 条、可匹配别名 3271 条（formOf 重定向）、删垃圾/重复词头 51 条、修词头 0 条、清理文本中的 HTML 残留 0 处；2026-12-08 修坏词头：改名 4261 条、补变体别名 5680 条",
+  "attribution": " © Kenkyusha, 2020\nCopyright © 2020 MONOKAKIDO Co. Ltd.",
+  "format": 3,
+  "revision": "knej6;2025-08-08+fushi20261208+u20261213",
+  "sourceLanguage": "en",
+  "targetLanguage": "ja",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan-commercial/main/indexes/kenkyusha-new-en-ja-6.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan-commercial/releases/latest/download/kenkyusha-new-en-ja-6.zip"
+}

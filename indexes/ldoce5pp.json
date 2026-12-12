@@ -1,0 +1,15 @@
+{
+  "title": "LDOCE5++ (LM5pp)",
+  "format": 3,
+  "revision": "2026.10.19+fushi20261208+u20261213",
+  "sequenced": true,
+  "author": "LDOCE5++ Yomitan converter",
+  "url": "https://forum.freemdict.com/",
+  "description": "Longman Dictionary of Contemporary English 5++ V2.15；朗文当代高级英语辞典 · 双语增强版；converter v1.1.0\nFushi 优化 2026-12-07：补词性 rules 64465 条、可匹配别名 8119 条（formOf 重定向）、删垃圾/重复词头 108 条、修词头 8 条、清理文本中的 HTML 残留 0 处；2026-12-08 修坏词头：改名 3 条、补变体别名 2 条",
+  "attribution": "Longman Dictionary of Contemporary English (Pearson); LM5pp HTML edition; data: https://forum.freemdict.com/",
+  "sourceLanguage": "en",
+  "targetLanguage": "zh",
+  "isUpdatable": true,
+  "indexUrl": "https://raw.githubusercontent.com/W1ght/english-yomitan-commercial/main/indexes/ldoce5pp.json",
+  "downloadUrl": "https://github.com/W1ght/english-yomitan-commercial/releases/latest/download/ldoce5pp.zip"
+}
